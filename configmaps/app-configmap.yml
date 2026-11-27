@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: vprofile
+data:
+  DB_HOST: mariadb
+  DB_PORT: "3306"
+  DB_NAME: accounts
+  DB_USER: root
+  CACHE_HOST: memcached
+  CACHE_PORT: "11211"
+  QUEUE_HOST: rabbitmq
+  QUEUE_PORT: "5672"

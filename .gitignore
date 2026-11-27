@@ -1,0 +1,17 @@
+# Kubernetes
+*.kubeconfig
+kubeconfig
+
+# Secrets with actual values
+# Note: secret YAMLs in this repo use placeholder values
+# Replace with real values before deploying
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
